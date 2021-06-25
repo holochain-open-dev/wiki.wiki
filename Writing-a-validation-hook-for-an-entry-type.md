@@ -1,4 +1,4 @@
-# What are "validation hooks" in Holochain and how do they work? 
+## What are "validation hooks" in Holochain and how do they work? 
 
 Validation hooks are defined in your Rust/wasm code, and so exist as a "hook" that Holochain calls into whenever any source chain "write" or "DhtOp" is being attempted. A "DhtOp" is a "Distributed Hash Table Operation". That means that you, or someone else, is attempting to make a change to either the "source chain" or "DHT" data stores, and that is why it is usually good to validate the data at that time. Along with some built-in ways that Holochain validates the operations, the application developer can also define some customized ways to validate. For different types of operations, there are specific hooks which can be triggered. Since there are different "entry types" that the application developer can also define, these "entry types" are likely to have their own unique validation rules that differ from each other.  We can set up the hook, with varying degrees of specificity, by following the pattern: 
 
@@ -45,7 +45,7 @@ For a more general validation pattern, you could have this:
 fn validate_create_entry(validate_data: ValidateData) -> ExternResult<ValidateCallbackResult>
 ```
 
-# ValidateData and ValidateCallbackResult
+## ValidateData and ValidateCallbackResult
 
 Regardless of which validation function name you use, and its specificity, the function signature will be the same, it is the contents of the data passed that will differ, as it will be more or less constrained by which contexts Holochain calls it in.
 
