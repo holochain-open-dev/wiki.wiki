@@ -1,6 +1,6 @@
 # What are "validation hooks" in Holochain and how do they work? 
 
-Validation hooks are defined in your Rust/wasm code, and so exist as a "hook" that Holochain calls into whenever any source chain "write" or "DhtOp" is being attempted. A "DhtOp" is a "Distributed Hash Table Operation". That means that you, or someone else, is attempting to make a change to either the "source chain" or "DHT" data stores, and that is why it is usually good to validate the data at that time. Along with some built-in ways that Holochain validates the operations, the application developer can also define some customized ways to validate. For different types of operations, there are specific hooks which can be triggered. Since there are different "entry types" that the application developer can also define, these "entry types" are likely to have their own unique validation rules that differ from each other.  We can set up the hook, by following the pattern: 
+Validation hooks are defined in your Rust/wasm code, and so exist as a "hook" that Holochain calls into whenever any source chain "write" or "DhtOp" is being attempted. A "DhtOp" is a "Distributed Hash Table Operation". That means that you, or someone else, is attempting to make a change to either the "source chain" or "DHT" data stores, and that is why it is usually good to validate the data at that time. Along with some built-in ways that Holochain validates the operations, the application developer can also define some customized ways to validate. For different types of operations, there are specific hooks which can be triggered. Since there are different "entry types" that the application developer can also define, these "entry types" are likely to have their own unique validation rules that differ from each other.  We can set up the hook, with varying degrees of specificity, by following the pattern: 
 
 `validate[_${createUpdateOrDeleteOperation}][_entry][_${entryType}]`
 
@@ -10,6 +10,7 @@ We can target validation of any `createUpdateOrDeleteOperation` by adding it to 
 Interestingly, we can define many or multiple of these hooks, and they will ALL have to pass in order for the operation to pass validation. If a hook is omitted from application code, it will be assumed to be a valid "pass". 
 
 **example**
+
 If I have an entry type defined like this:
 ```rust
 #[hdk_entry(id = "edge")]
