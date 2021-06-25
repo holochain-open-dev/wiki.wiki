@@ -1,3 +1,11 @@
+## When do I need a proxy server
+
+You don't need a proxy server if you are trying to connect two nodes that are in the same LAN, or if using the mDNS network mode.
+
+Only use the proxy if using the quic network type and trying to connect over the internet, when your computers don't have a public IP facing the internet.
+
+## Running
+
 You can run this in your local PC, or if you want it to be accessible by the outside world, in a cloud instance.
 
 First, install the `kitsune_p2p_proxy` package:
