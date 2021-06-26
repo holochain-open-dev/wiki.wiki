@@ -1,4 +1,4 @@
-There is a sample repository here, which covers an explanation of unit testing your validation hooks
+There is a sample repository here, which covers an explanation of unit testing your validation hooks in Rust.
 
 https://github.com/holochain-open-dev/minimal-hdk-unit-test-example
 
