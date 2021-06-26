@@ -133,3 +133,5 @@ Through all this, you've also seen how `ValidateCallbackResult` can be used. We 
 When declaring an operation as "valid" we don't need to give a reason. It has passed all and any validation rules we've defined, that's why it's valid. We just return from the function `Ok(ValidateCallbackResult::Valid)`. Chances are this is the last thing you will write, or the last logical branch, since you have to eliminate all the options that make it invalid first. 
 
 There is a third variant of `ValidateCallbackResult` to cover. It's called `ValidateCallbackResult::UnresolvedDependencies`. It's likely the most complex of the three variants. 
+
+[To be continued...]
