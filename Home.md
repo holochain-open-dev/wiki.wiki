@@ -1,1 +1,1 @@
-Developers in the Holochain community are working together here to improve access to how-to instructions as well as unblocking common development issues. Explore!
+Developers in the Holochain community are working together here to improve access to how-to instructions as well as unblocking common development issues. Explore using the right hand navigation bar!
