@@ -27,7 +27,7 @@ When encoded with [msgpack](https://msgpack.org/) and [serde](https://serde.rs/)
 }
 ```
 
-This is awkward, as there are no contents nested within "Root". It just becomes a weird data structure.
+This is awkward, as there are no contents nested within "Root". It just becomes a weird data structure that is hard to match against which is probably what you want to do with an enum.
 
 I would rather see this come out:
 ```javascript
