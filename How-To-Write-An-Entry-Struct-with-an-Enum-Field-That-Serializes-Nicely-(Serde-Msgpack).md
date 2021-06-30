@@ -86,7 +86,7 @@ This solution covers any case where serialization and deserialization by Holocha
 #[serde(into = "UIEnum")]
 ```
 
-They specify an alternative data structure for serde to attempt to convert to and from during serialization. Since `UIEnum` looks like this:
+They specify an alternative data structure for `serde` to attempt to convert to and from during serialization. Since `UIEnum` looks like this:
 ```rust
 pub struct UIEnum(String);
 ```
@@ -107,7 +107,7 @@ impl fmt::Display for Hierarchy {
     write!(f, "{:?}", self)
   }
 }
-```. 
+```
 
 ### Outcome
 
