@@ -3,6 +3,12 @@
 Say that I have a struct acting as a Holochain entry type, like
 
 ```rust
+#[hdk_entry(id = "goal")]
+#[derive(Clone, PartialEq)]
+pub struct Goal {
+  pub hierarchy: Hierarchy,
+}
+
 #[derive(Serialize, Deserialize, Debug, SerializedBytes, Clone, PartialEq)]
 pub enum Hierarchy {
   Root,
@@ -10,12 +16,6 @@ pub enum Hierarchy {
   Branch,
   Leaf,
   NoHierarchy,
-}
-
-#[hdk_entry(id = "goal")]
-#[derive(Clone, PartialEq)]
-pub struct Goal {
-  pub hierarchy: Hierarchy,
 }
 ```
 
