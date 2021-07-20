@@ -1,4 +1,4 @@
-When rewriting from holochain-rust to holochain (rsm) the core team decided to serialize hashes not as simple strings, but as structs, containing buffers. So when you deserialize these hashes on the other side, (like a client/ui), you are going to get something similar. 
+When rewriting from holochain-rust to holochain (rsm) the core team decided to serialize hashes (HoloHash) not as simple strings, but as structs, containing buffers. So when you deserialize these hashes on the other side, (like a client/ui), you are going to get something similar. 
 Chances are, you had a lot of assumptions in your UI about hashes (entry hashes, header hashes, agent pub keys, dna hashes) being strings, which will break now. UNLESS you take matters into your own hands, like proposed first in the code for Acorn, and wrap the default hash structs with wrapper structs that express your own serialization preferences, in our case, to strings. 
 Joel wrote this up into a helper file/structs in a new 'hc-utils' crate. See specifically this
 https://github.com/holochain/hc-utils/blob/develop/crates/hc-utils/src/wrappers.rs
