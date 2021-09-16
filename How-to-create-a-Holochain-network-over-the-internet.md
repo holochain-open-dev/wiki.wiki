@@ -10,7 +10,7 @@ You can use the one provided by holochain at:
 kitsune-proxy://CIW6PxKxsPPlcuvUCbMcKwUpaMSmB7kLD8xyyj4mqcw/kitsune-quic/h/165.22.32.11/p/5778/--
 ```
 
-Or you can [setup your own proxy server](/How-to-setup-your-own-kitsune-proxy) to not depend on their service.
+Or you can [setup your own proxy server](https://github.com/holochain-open-dev/wiki/wiki/How-to-setup-your-own-kitsune-proxy) to not depend on their service.
 
 ## Point to the bootstrap service
 
