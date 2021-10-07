@@ -3,13 +3,13 @@ This assumes that you have a `default.nix` in the root folder of your project, f
 1. Find the hashes of the new version of Holochain.
   - They should be [here](https://github.com/holochain/holochain-nixpkgs/blob/97b44b90afc6a813f0008a10c420b9a24ccc2d5c/packages/holochain/versions.nix#L29).
   - Copy and paste it from other people's `default.nix` files.
-2. In your `default.nix` file, replace the hashes contained inside the `holochainVersion` property of the `default.nix` with the ones for the new Holochain version:
+2. In your `default.nix` file, replace the `rev` and hashes contained inside the `holochainVersion` property of the `default.nix` with the ones for the new Holochain version:
 
 ```nix
     holochainVersion = {
-      rev = "holochain-0.0.109";
-      sha256 = "1rwss1y8cd52ccd0875pfpbw6v518vcry3hjc1lja69x2g2x12qb";
-      cargoSha256 = "08a72d7nqpakml657z9vla739cbg8y046av4pwisdgj1ykyzyi60";
+      rev = "holochain-0.0.109"; // This should be replaced
+      sha256 = "1rwss1y8cd52ccd0875pfpbw6v518vcry3hjc1lja69x2g2x12qb"; // This should be replaced
+      cargoSha256 = "08a72d7nqpakml657z9vla739cbg8y046av4pwisdgj1ykyzyi60"; // This should be replaced
       bins = {
         holochain = "holochain";
         hc = "hc";
@@ -17,8 +17,8 @@ This assumes that you have a `default.nix` in the root folder of your project, f
       };
 
       lairKeystoreHashes = {
-        sha256 = "12n1h94b1r410lbdg4waj5jsx3rafscnw5qnhz3ky98lkdc1mnl3";
-        cargoSha256 = "0axr1b2hc0hhik0vrs6sm412cfndk358grfnax9wv4vdpm8bq33m";
+        sha256 = "12n1h94b1r410lbdg4waj5jsx3rafscnw5qnhz3ky98lkdc1mnl3"; // This should be replaced
+        cargoSha256 = "0axr1b2hc0hhik0vrs6sm412cfndk358grfnax9wv4vdpm8bq33m"; // This should be replaced
       };
     };
 ```
