@@ -1,0 +1,41 @@
+If people are having issues with NixOS or need to access the holochain binary as I do with HoloNET (auto-starts and shutdowns conductors and allows Holochain to be integrated with a .NET app (mobile, desktop or web), then this is for you.... :)
+
+Installing Holochain Natively On Windows.
+-------------------------------------------
+
+1. https://rustup.rs/#
+
+2. git clone https://github.com/holochain/holochain
+
+3. cd holochain
+
+4. setx FIX_SQL_FMT 1
+
+5. rustup toolchain install 1.54
+
+6. cargo install --path crates/holochain
+
+7. cargo install --path crates/hc
+
+8. set CARGO_TARGET_DIR=target
+
+9. rustup target install wasm32-unknown-unknown
+
+-----------------------------------------------------
+
+Then follow this to create your hAPP:
+https://github.com/holochain/happ-build-tutorial
+
+*Step 10 below is different for Windows than in the guide above. Steps 11 onwards are the same...
+
+10 .Then to compile your Zomes into WASM run this from the root of your project dir (containing your zomes in a sub-folder called zomes).
+
+cargo build --release --target wasm32-unknown-unknown
+
+11. hc dna init workdir/dna   - Where workdir/dna is the path to the folder you wish to store your dna in. ONLY NEED TO RUN ONCE.
+12. hc dna pack workdir/dna   - Pack your WASM into (a) new dna file(s).
+13. hc app init workdir/happ  - Where workdir/happ is the path to the folder you wish to store your app in. ONLY NEED TO RUN ONCE.
+14. hc app pack workdir/happ  - Pack your dna(s) into a new hApp file.
+15. hc sandbox generate workdir/happ --run=8888  - Run your hApp! :)
+
+-----------------------------------------------------
