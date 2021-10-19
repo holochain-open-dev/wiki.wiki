@@ -9,3 +9,4 @@ So far we have the following guides:
 - [How to unit test with the HDK in Rust: validation hooks](https://github.com/holochain-open-dev/wiki/wiki/How-to-UNIT-TEST-in-Rust:-validation-hooks)
 - [How To Write An Entry Struct with an Enum Field That Serializes Nicely (Serde Msgpack)](https://github.com/holochain-open-dev/wiki/wiki/How-To-Write-An-Entry-Struct-with-an-Enum-Field-That-Serializes-Nicely-(Serde-Msgpack))
 - [Writing a validation hook for an entry type](https://github.com/holochain-open-dev/wiki/wiki/Writing-a-validation-hook-for-an-entry-type)
+- [Scheduling zome functions to be run after an interval or on a schedule](https://github.com/holochain-open-dev/wiki/wiki/How-to-use-the-scheduler-in-your-zome)
