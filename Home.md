@@ -10,3 +10,4 @@ So far we have the following guides:
 - [How To Write An Entry Struct with an Enum Field That Serializes Nicely (Serde Msgpack)](https://github.com/holochain-open-dev/wiki/wiki/How-To-Write-An-Entry-Struct-with-an-Enum-Field-That-Serializes-Nicely-(Serde-Msgpack))
 - [Writing a validation hook for an entry type](https://github.com/holochain-open-dev/wiki/wiki/Writing-a-validation-hook-for-an-entry-type)
 - [Scheduling zome functions to be run after an interval or on a schedule](https://github.com/holochain-open-dev/wiki/wiki/How-to-use-the-scheduler-in-your-zome)
+- [Using the `post_commit` hook in your zome](https://github.com/holochain-open-dev/wiki/wiki/How-to-use-the-%60post_commit%60-hook-in-your-zome)
