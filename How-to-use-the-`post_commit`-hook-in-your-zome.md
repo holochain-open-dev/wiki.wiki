@@ -3,6 +3,7 @@ Within a zome function call, all source chain writes either succeed or fail at o
 The `post_commit` hook calls a `post_commit` callback in your zome after any of its functions have _successfully_ committed their data to the agent's source chain. This lets you perform those follow-up actions, knowing that the data truly does exist. This is useful for things like:
 
 * Sending a signal to channel participants once you've posted a message to a channel.
+* Continuing some agent-to-agent interaction via `call_remote` that can only complete after a confirmed source chain write.
 * [Scheduling](https://github.com/holochain-open-dev/wiki/wiki/How-to-use-the-scheduler-in-your-zome) or dispatching a follow-up task that commits new data once a prior task has finished.
 
 Your `post_commit` callback receives a `Vec<SignedHeaderHashed>`, containing the batch of headers that were committed together as a result of a single zome function call. There might be all sorts of app entries, links, and system elements being committed to an agent's source chain from different functions within one zome. So your `post_commit` callback will probably be written as a 'dispatcher' function that knows how to interpret the batch of headers it receives and do the right thing, either within its own structure or by passing work off to another function.
