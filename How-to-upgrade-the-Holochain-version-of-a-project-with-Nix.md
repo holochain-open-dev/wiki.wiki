@@ -1,3 +1,16 @@
+## Cachix
+
+If you haven't yet, enable cachix with:
+
+```bash
+nix-env -iA cachix -f https://cachix.org/api/v1/install
+cachix use holochain-ci
+```
+
+Read more about holochain and cachix [here](https://github.com/holochain/holochain-nixpkgs#reducing-compile-times-with-cachix).
+
+## Upgrading to the latest holochain release
+
 This guide will show you how to upgrade the holochain version to the **latest released one**.
 
 0. Starting from this `default.nix` file in the the root folder of your project:
@@ -38,3 +51,4 @@ This will give some output like this:
   - Upgrade the `holo_hash` version: see available versions [here](https://crates.io/crates/holo_hash).
 
 That's it! Try to compile your hApp and fix any breaking changes from the HDK in your code.
+
