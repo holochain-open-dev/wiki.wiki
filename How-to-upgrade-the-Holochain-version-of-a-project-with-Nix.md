@@ -37,4 +37,4 @@ This will give some output like this:
   - Upgrade the `hdk` version: see available versions [here](https://crates.io/crates/hdk).
   - Upgrade the `holo_hash` version: see available versions [here](https://crates.io/crates/holo_hash).
 
-That's it! Try to compile your hApp and fix any breaking changes fro the HDK in your code.
+That's it! Try to compile your hApp and fix any breaking changes from the HDK in your code.
