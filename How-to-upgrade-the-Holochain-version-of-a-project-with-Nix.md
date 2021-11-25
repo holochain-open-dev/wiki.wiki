@@ -30,6 +30,17 @@ in nixpkgs.mkShell {
 }
 ```
 
+If you would like to use a specific pre-build holochain version, you can set a `holochainVersionId` here
+```nix
+# change this line to
+  holonix = import (holonixPath) {} 
+# this
+  holonix = import (holonixPath) {
+    holochainVersionId = "v0_0_115";
+  } 
+```
+All available pre-built holochain version can be found [here](https://github.com/holochain/holonix/blob/61955a8fa318cab42cbf6013e52b266f363aaf8b/VERSIONS.md)
+
 1. Get the newest holonix revision:
 
 ```bash
