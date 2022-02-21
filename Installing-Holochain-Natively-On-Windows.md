@@ -3,7 +3,7 @@ If people are having issues with NixOS or need to access the holochain binary as
 Installing Holochain Natively On Windows.
 -------------------------------------------
 
-1. https://rustup.rs/#
+1. https://rustup.rs/# (or if already installed run "rustup update" to update to latest version.)
 
 2. git clone https://github.com/holochain/holochain
 
