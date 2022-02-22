@@ -59,7 +59,6 @@ This will give some output like this:
 
 4. Go into the `Cargo.toml` of your zomes and:
   - Upgrade the `hdk` version: see available versions [here](https://crates.io/crates/hdk).
-  - Upgrade the `holo_hash` version: see available versions [here](https://crates.io/crates/holo_hash).
 
 That's it! Try to compile your hApp and fix any breaking changes from the HDK in your code.
 
