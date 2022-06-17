@@ -36,10 +36,18 @@ cargo build --release --target wasm32-unknown-unknown
 14. hc app pack workdir/happ  - Pack your dna(s) into a new hApp file.
 15. hc sandbox generate workdir/happ --run=8888  - Run your hApp! :) (But subsequent calls you can instead use hc sandbox run 0)
 
---------------------------------------------
+-----------------------------------------------------
 
 To get list of active cells (dna hash and agentHash):
 hc sandbox call --running [INSERT_YOUR_ADMIN_WS_PORT_HERE] list-cells
 hc sandbox call list-cells
 hc sandbox run
 hc sandbox run 0 - to run the first cell and then do hc sandbox call 0 list-cells in a seperate terminal to check the cellids for the first sandbox (index 0) specifically
+
+-----------------------------------------------------
+
+To enable additional trace/debug info run this in command line:
+SET RUST_LOG=trace
+
+To diable again run this:
+SET RUST_LOG=off
