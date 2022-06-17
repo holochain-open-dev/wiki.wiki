@@ -1,5 +1,3 @@
-If people are having issues with NixOS or need to access the holochain binary as I do with HoloNET (auto-starts and shutdowns conductors and allows Holochain to be integrated with a .NET app (mobile, desktop or web), then this is for you.... :)
-
 Installing Holochain Natively On Windows.
 -------------------------------------------
 
@@ -36,6 +34,12 @@ cargo build --release --target wasm32-unknown-unknown
 12. hc dna pack workdir/dna   - Pack your WASM into (a) new dna file(s).
 13. hc app init workdir/happ  - Where workdir/happ is the path to the folder you wish to store your app in. ONLY NEED TO RUN ONCE.
 14. hc app pack workdir/happ  - Pack your dna(s) into a new hApp file.
-15. hc sandbox generate workdir/happ --run=8888  - Run your hApp! :)
+15. hc sandbox generate workdir/happ --run=8888  - Run your hApp! :) (But subsequent calls you can instead use hc sandbox run 0)
 
------------------------------------------------------
+--------------------------------------------
+
+To get list of active cells (dna hash and agentHash):
+hc sandbox call --running [INSERT_YOUR_ADMIN_WS_PORT_HERE] list-cells
+hc sandbox call list-cells
+hc sandbox run
+hc sandbox run 0 - to run the first cell and then do hc sandbox call 0 list-cells in a seperate terminal to check the cellids for the first sandbox (index 0) specifically
