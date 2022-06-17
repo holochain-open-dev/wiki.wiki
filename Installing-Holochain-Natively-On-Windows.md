@@ -38,10 +38,10 @@ cargo build --release --target wasm32-unknown-unknown
 
 -----------------------------------------------------
 
-To get list of active cells (dna hash and agentHash):
-hc sandbox call --running [INSERT_YOUR_ADMIN_WS_PORT_HERE] list-cells
-hc sandbox call list-cells
-hc sandbox run
+To get list of active cells (dna hash and agentHash):<br>
+hc sandbox call --running [INSERT_YOUR_ADMIN_WS_PORT_HERE] list-cells<br>
+hc sandbox call list-cells<br>
+hc sandbox run<br>
 hc sandbox run 0 - to run the first cell and then do hc sandbox call 0 list-cells in a seperate terminal to check the cellids for the first sandbox (index 0) specifically
 
 -----------------------------------------------------
