@@ -46,8 +46,8 @@ hc sandbox run 0 - to run the first cell and then do hc sandbox call 0 list-cell
 
 -----------------------------------------------------
 
-To enable additional trace/debug info run this in command line:
+To enable additional trace/debug info run this in command line:<br>
 SET RUST_LOG=trace
 
-To diable again run this:
+To diable again run this:<br>
 SET RUST_LOG=off
