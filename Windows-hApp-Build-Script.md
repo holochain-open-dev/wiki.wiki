@@ -1,4 +1,4 @@
-
+```
 REM Set the workdir variable below to the workdir where your dna and happ folders are.
 REM See https://github.com/holochain-open-dev/wiki/wiki/Installing-Holochain-Natively-On-Windows for more info...
 
@@ -27,3 +27,4 @@ ECHO.
 ECHO Running hApp...
 ECHO.
 hc sandbox generate %workdir%/happ --run=8888 
+```
