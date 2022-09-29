@@ -1,4 +1,4 @@
-Installing Holochain Natively On Windows.
+# Installing Holochain Natively On Windows.
 -------------------------------------------
 
 1. https://rustup.rs/# (or if already installed run "rustup update" to update to latest version.)
