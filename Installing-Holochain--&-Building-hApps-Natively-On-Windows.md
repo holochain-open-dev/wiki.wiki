@@ -1,4 +1,6 @@
-# Installing Holochain Natively On Windows.
+# Holochain Natively On Windows
+
+## Installing Holochain Natively On Windows.
 -------------------------------------------
 
 1. https://rustup.rs/# (or if already installed run "rustup update" to update to latest version.)
@@ -21,7 +23,7 @@
 
 -----------------------------------------------------
 
-# Building You hApp On Windows
+## Building You hApp On Windows
 
 Then follow this to create your hAPP:
 https://github.com/holochain/happ-build-tutorial
@@ -42,7 +44,9 @@ NOTE: You may need to call hc sandbox clean first if you have a previous hApp yo
 
 -----------------------------------------------------
 
-**UPDATE:** You can now run the handy BUILD batch/ script I created for my OASIS hApp here: \
+## hApp BUILD Script
+
+You can now run this handy BUILD batch/ script I created for my OASIS hApp here: \
 https://github.com/NextGenSoftwareUK/OASIS-Holochain-hApp/blob/main/BUILD.bat
 
 It can also be found here: \
@@ -51,6 +55,8 @@ https://github.com/holochain-open-dev/wiki/wiki/Windows-hApp-Build-Script
 You will need to edit the top line to point to the location you wish your workdir to be (where your DNA and hApp will be compiled to).
 
 You then simply call BUILD from your hApp root directory where it will automate the build process above. The first time you build your hApp you will need to manually edit the happ.yaml file found in the hApp folder in the workdir to point to the correct path for the DNA. Later versions of this script will automate this process also. But after the first initial build and this step has been done the process is fully automated from this point on... hAppy days! :)
+
+## hApp RUN Script
 
 There is also a RUN script, which can be found here: \
 https://github.com/NextGenSoftwareUK/OASIS-Holochain-hApp/blob/main/RUN.bat
@@ -62,13 +68,24 @@ You simply run this to run your hApp.
 
 -----------------------------------------------------
 
-# Handy Commands
+## Handy Commands
+
+### Get List Of Active Cells
 
 To get list of active cells (dna hash and agentHash):<br>
 hc sandbox call --running [INSERT_YOUR_ADMIN_WS_PORT_HERE] list-cells<br>
 hc sandbox call list-cells<br>
+
+### To Run Your hApp
+
 hc sandbox run<br>
-hc sandbox run 0 - to run the first cell and then do hc sandbox call 0 list-cells in a seperate terminal to check the cellids for the first sandbox (index 0) specifically
+
+To run the first cell:
+hc sandbox run 0 
+
+Then do hc sandbox call 0 list-cells in a separate terminal to check the cellids for the first sandbox (index 0).
+
+### Logging/Tracing
 
 To enable additional trace/debug info run this in command line:<br>
 SET RUST_LOG=trace
