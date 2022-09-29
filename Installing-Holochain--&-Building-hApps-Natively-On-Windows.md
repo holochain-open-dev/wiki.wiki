@@ -92,3 +92,16 @@ SET RUST_LOG=trace
 
 To diable again run this:<br>
 SET RUST_LOG=off
+
+-----------------------------------------------------
+
+## HoloNET
+
+If you are looking for a .NET/Unity Holochain Client then check out HoloNET here: \
+https://github.com/holochain-open-dev/holochain-client-csharp
+
+## .NET HDK
+
+We will soon also be releasing the Low Code Generator .NET HDK, you can track the progress here:
+https://github.com/NextGenSoftwareUK/Holochain-.NET-HDK \
+https://github.com/NextGenSoftwareUK/Our-World-OASIS-API-HoloNET-HoloUnity-And-.NET-HDK
