@@ -23,7 +23,7 @@
 
 -----------------------------------------------------
 
-## Building You hApp On Windows
+## Building Your hApp On Windows
 
 Then follow this to create your hAPP:
 https://github.com/holochain/happ-build-tutorial
