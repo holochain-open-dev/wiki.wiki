@@ -48,6 +48,26 @@ hc sandbox run 0 - to run the first cell and then do hc sandbox call 0 list-cell
 
 -----------------------------------------------------
 
+**UPDATE:** You can now run the handy BUILD batch/ script I created for my OASIS hApp here: \
+https://github.com/NextGenSoftwareUK/OASIS-Holochain-hApp/blob/main/BUILD.bat
+
+It can also be found here: \
+https://github.com/holochain-open-dev/wiki/wiki/Windows-hApp-Build-Script
+
+You will need to edit the top line to point to the location you wish your workdir to be (where your DNA and hApp will be compiled to).
+
+You then simply call BUILD from your hApp root directory where it will automate the build process above. The first time you build your hApp you will need to manually edit the happ.yaml file found in the hApp folder in the workdir to point to the correct path for the DNA. Later versions of this script will automate this process also. But after the first initial build and this step has been done the process is fully automated from this point on... hAppy days! :)
+
+There is also a RUN script, which can be found here: \
+https://github.com/NextGenSoftwareUK/OASIS-Holochain-hApp/blob/main/RUN.bat
+
+It can also be found here: \
+https://github.com/holochain-open-dev/wiki/wiki/Windows-hApp-Run-Script
+
+You simply run this to run your hApp.
+
+-----------------------------------------------------
+
 To enable additional trace/debug info run this in command line:<br>
 SET RUST_LOG=trace
 
