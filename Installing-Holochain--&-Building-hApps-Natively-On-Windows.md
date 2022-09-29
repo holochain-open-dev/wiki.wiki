@@ -21,6 +21,8 @@ Installing Holochain Natively On Windows.
 
 -----------------------------------------------------
 
+# Building You hApp On Windows
+
 Then follow this to create your hAPP:
 https://github.com/holochain/happ-build-tutorial
 
@@ -37,14 +39,6 @@ cargo build --release --target wasm32-unknown-unknown
 15. hc sandbox generate workdir/happ --run=8888  - Run your hApp! :) (But subsequent calls you can instead use hc sandbox run 0)
 
 NOTE: You may need to call hc sandbox clean first if you have a previous hApp you have run with hc sandbox before.
-
------------------------------------------------------
-
-To get list of active cells (dna hash and agentHash):<br>
-hc sandbox call --running [INSERT_YOUR_ADMIN_WS_PORT_HERE] list-cells<br>
-hc sandbox call list-cells<br>
-hc sandbox run<br>
-hc sandbox run 0 - to run the first cell and then do hc sandbox call 0 list-cells in a seperate terminal to check the cellids for the first sandbox (index 0) specifically
 
 -----------------------------------------------------
 
@@ -67,6 +61,14 @@ https://github.com/holochain-open-dev/wiki/wiki/Windows-hApp-Run-Script
 You simply run this to run your hApp.
 
 -----------------------------------------------------
+
+# Handy Commands
+
+To get list of active cells (dna hash and agentHash):<br>
+hc sandbox call --running [INSERT_YOUR_ADMIN_WS_PORT_HERE] list-cells<br>
+hc sandbox call list-cells<br>
+hc sandbox run<br>
+hc sandbox run 0 - to run the first cell and then do hc sandbox call 0 list-cells in a seperate terminal to check the cellids for the first sandbox (index 0) specifically
 
 To enable additional trace/debug info run this in command line:<br>
 SET RUST_LOG=trace
