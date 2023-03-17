@@ -43,6 +43,7 @@ cargo build --release --target wasm32-unknown-unknown
 NOTE: You may need to call hc sandbox clean first if you have a previous hApp you have run with hc sandbox before.
 
 NOTE: You may get a message saying that lair_keystore is not found. In which case you need to install lair_keystore :
+
 cargo install lair_keystore
 
 While installing lair_keystore, you might get an error saying "This perl implementation doesn't produce Unix like paths (with forward slash directory separators). Please use an implementation that matches your building platform", in which case you have to install strawberry perl : https://strawberryperl.com/ , and make sure the strawberry perl path definition in the PATH are the first to appear, before any other perl path.
