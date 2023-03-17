@@ -41,6 +41,7 @@ cargo build --release --target wasm32-unknown-unknown
 15. hc sandbox generate workdir/happ --run=8888  - Run your hApp! :) (But subsequent calls you can instead use hc sandbox run 0)
 
 NOTE: You may need to call hc sandbox clean first if you have a previous hApp you have run with hc sandbox before.
+
 NOTE: You may get a message saying that lair_keystore is not found. In which case you need to install lair_keystore :
 cargo install lair_keystore
 
