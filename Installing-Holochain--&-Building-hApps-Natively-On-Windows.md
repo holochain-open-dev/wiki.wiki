@@ -21,6 +21,18 @@
 
 9. rustup target install wasm32-unknown-unknown
 
+
+NOTES: If you have issues installing using path above then try installing directly from crates.io such as:
+
+`cargo install --version 0.1.5 holochain`
+`cargo install --version 0.1.5 holochain_cli`
+
+If you get errors about OpenSSL being missing then you will need to install OpenSSL using the following:
+https://thesecmaster.com/procedure-to-install-openssl-on-the-windows-platform/
+
+You may need to install a different version of lair keystone:
+`cargo install --version 0.2.3 --force lair_keystore`
+
 -----------------------------------------------------
 
 ## Building Your hApp On Windows
