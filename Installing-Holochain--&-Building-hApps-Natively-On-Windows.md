@@ -49,6 +49,7 @@ cargo install lair_keystore
 While installing lair_keystore, you might get an error saying "This perl implementation doesn't produce Unix like paths (with forward slash directory separators). Please use an implementation that matches your building platform", in which case you have to install strawberry perl : https://strawberryperl.com/ , and make sure the strawberry perl path definition in the PATH are the first to appear, before any other perl path.
 
 NOTE: Installing strawberryperl may also resolve other errors you get.
+
 -----------------------------------------------------
 
 ## hApp BUILD Script
